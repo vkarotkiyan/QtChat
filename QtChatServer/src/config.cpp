@@ -7,9 +7,9 @@ void Config::writeConfig(){
     QString port = "7777";
     QString mysql_server_ip = "localhost";
     QString mysql_server_port = "3306";
-    QString mysql_database = "chatdb1";
+    QString mysql_database = "chatdb";
     QString mysql_login = "root";
-    QString mysql_password = "Victk0r$";
+    QString mysql_password = "root";
     QString db_interface = "mysqlapi";
     QString log_file = "chat_log.txt";
     QFile file(pathFile(C_FILE));
@@ -63,9 +63,9 @@ QVector<QString> Config::readConfig(){
         config.push_back("7777");
         config.push_back("localhost");
         config.push_back("3306");
-        config.push_back("chatdb1");
+        config.push_back("chatdb");
         config.push_back("root");
-        config.push_back("Victk0r$");
+        config.push_back("root");
         config.push_back("mysqlapi");
         config.push_back("chat_log.txt");
         writeConfig();
